@@ -22,7 +22,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/too
 
 默认安装目录是 `~/.oh-my-zsh`，日常配置放在 `~/.zshrc`。
 
-### 二、配置 Powerlevel10k 主题
+### 二、配置主题
 
 Powerlevel10k 是我自己使用的 Zsh 提示符主题，可以按需显示当前目录、Git 分支和命令退出状态。先把主题克隆到 Oh My Zsh 的自定义主题目录。[Powerlevel10k 安装说明](https://github.com/romkatv/powerlevel10k#oh-my-zsh)
 
